@@ -141,3 +141,5 @@ inactive guest cleanup skips them until settlement finishes.
 Well frankly I vibe coded most of these. Typescript and everything here are new to me (I'm a Python dev anyway), I can take time and can build all of these anyway; but with the incoming deadline, I have to rely on Vscode Copilot. Well and I want to see what I can do with AI too, and its too fast...
 
 So if you want to use this project for your service, please, please, and please, read the whole Supabase migrations again and check if anything leaks. Security is my worst thing here. I had proofread, but there might be error due to being vibed code. Please check the whole thing before giving to your customers.
+
+And on final thought, I really hate vibe coding ain't I. Now, I can't understand a single thing in this project, unless rereading like a whole week or so.
